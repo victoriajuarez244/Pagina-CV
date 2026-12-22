@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Victoria Juárez | Portfolio</title>
+    <meta name="description" content="Administración digital, gestión de datos y desarrollo web.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header>
+        <a class="marca" href="#inicio">Victoria Juarez</a>
+        <button id="menu" aria-expanded="false" aria-controls="nav">☰ Menú</button>
+        <nav id="nav">
+            <a href="#sobre-mi">Sobre mí</a><a href="#habilidades">Habilidades</a><a href="#proyectos">Proyectos</a>
+            <a href="#experiencia">Experiencia</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a>
+        </nav>
+        <button id="tema">Modo oscuro</button>
+    </header>
+    <main>
+        <section id="inicio" class="hero">
+            <h1>Victoria Juarez</h1>
+            <p class="lema">Administración digital, gestión de datos y desarrollo web</p>
+            <p>Organizo información, aprendo herramientas rápido y busco soluciones a los problemas.</p>
+            <p><a class="boton" href="#proyectos">Explorar proyectos</a> <a class="boton linea"
+                    href="#contacto">Contactarme</a></p>
+        </section>
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+            <p>Soy una persona responsable, creativa y con muchas ganas de aprender. Tengo experiencia en atención al
+                público, caja y organización de tareas. Me interesa la tecnología, la programación y las herramientas de
+                inteligencia artificial. Me adapto rápidamente a nuevas herramientas y me gusta encontrar soluciones a
+                los problemas.</p>
+        </section>
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <div class="grilla" id="skills"></div>
+        </section>
+        <section id="proyectos">
+            <h2>Proyectos</h2>
+            <div class="grilla" id="cards"></div>
+        </section>
+        <section id="experiencia">
+            <h2>Experiencia</h2>
+            <div class="tiempo">
+
+                <article class="card">
+                    <h3>Niñera | Cuidado infantil</h3>
+                    <p>Experiencia independiente</p>
+                    <ul>
+                        <li>Cuidado y acompañamiento de un niño de 6 años.</li>
+                        <li>Supervisión de actividades diarias y recreativas.</li>
+                        <li>Organización de rutinas y horarios.</li>
+                        <li>Atención a sus necesidades y bienestar.</li>
+                        <li>Responsabilidad, paciencia y comunicación.</li>
+                    </ul>
+                    <p><strong>Habilidades desarrolladas:</strong> organización, responsabilidad, atención, resolución
+                        de situaciones cotidianas y adaptación.</p>
+                </article>
+                <article class="card">
+                    <h3>Atención al público en el Bazar Soliel </h3>
+                    <p>Trato directo con personas y respuesta a sus consultas.</p>
+                    <h3>Caja</h3>
+                    <p>Tareas de caja que requieren atención y responsabilidad.</p>
+                    <h3>Organización de tareas</h3>
+                    <p>Orden y seguimiento del trabajo pendiente.</p>
+                    <h3>Datos de referencia </h3>
+                    <p>Blvd.Estanislao Lopez 735</p>
+                    <p>0341-599-2121</p>
+
+                </article>
+            </div>
+        </section>
+        <section id="formacion">
+            <h2>Formación y certificados</h2>
+            <div class="grilla" id="certs"></div>
+            <article class="card">
+                <h3>Formación académica</h3>
+                <p>Escuela 643 GRANADEROS DE SAN LORENZO-Secundario completo</p>
+                <p>Instituto Superior N° 4038 Juan Pablo II-Terciario en curso</p>
+            </article>
+            <div class="grilla">
+                <article class="card">
+                    <a href="./img/certificado-claude.png" target="_blank">
+                        <img src="./img/certificado-claude.png" alt="Certificado Inmersión Claude en la práctica"
+                            style="width: 100%; height: auto;">
+                    </a>
+                    <h3>Inmersión Claude en la práctica</h3>
+                    <p>Daxus Latam · 8 horas · 5 de diciembre de 2026</p>
+                </article>
+            </div>
+        </section>
+
+
+
+        
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p><a href="mailto:victoriajuarez757@gmail.com">victoriajuarez757@gmail.com</a></p>
+            <p>0341-300-5198</p>
+            <p><a class="boton" href="mailto:victoriajuarez757@gmail.com?subject=Contacto%20desde%20tu%20portfolio">✉
+                    Enviar un correo</a></p>
+        </section>
+    </main>
+    <a id="arriba" href="#inicio" aria-label="Volver al inicio">↑</a>
+    <script src="./javascript/script.js"></script>
+</body>
+
+</html>
