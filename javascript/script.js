@@ -34,7 +34,7 @@ $("#skills").innerHTML = Object.entries(SKILLS)
     .map(([k, v]) => `<article class="card"><h3>${k}</h3><p>${v}</p></article>`).join("");
 
 $("#cards").innerHTML = PROYECTOS.map(p => `<article class="card">
-  <img src="${p.img}" alt="Ilustración de ${p.nombre}"><h3>${p.nombre}</h3><p>${p.desc}</p><small>${p.tec}</small>
+  <img " alt="Ilustración de ${p.nombre}"><h3>${p.nombre}</h3><p>${p.desc}</p><small>${p.tec}</small>
   <p>${boton(p.repo, "Ver mis repositorios")}</p></article>`).join("");$("#flujos").innerHTML = Object.entries(FLUJOS).map(([titulo, pasos]) => `<article class="card"><h3>${titulo}</h3>
   <svg viewBox="0 0 220 ${pasos.length * 56}" role="img" aria-label="${pasos.join(", luego ")}">${pasos.map((t, i) => `
   <rect x="10" y="${i * 56 + 2}" width="200" height="34" rx="8" fill="#172B42" stroke="#D6B46A"/>
